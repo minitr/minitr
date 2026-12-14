@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" role="img" aria-label="minitr · Field notes">
+<defs>
+<linearGradient id="sky" x2="1" y2=".1"><stop stop-color="#eff5ff"/><stop offset="1" stop-color="#bbc9ee"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="210" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="210" fill="url(#sky)"/>
+<circle cx="728" cy="88" r="49" fill="#fff2d7"/>
+<path fill="#a3b6dc" d="M364 195L562 93 634 126 678 101 787 149 891 72 960 98V210H364"/>
+<path fill="#879fcf" d="M562 93L592 158 634 126M891 72L920 144 960 98"/>
+<path fill="#7395bb" d="M430 210L650 117 803 173 960 119V210"/>
+<path fill="#527999" d="M650 117L706 183 803 173"/>
+<path fill="#55c9c2" d="M0 180L275 193 482 163 661 183 960 147V210H0"/>
+<path fill="#97e3d9" d="M0 184L278 193 482 163 389 210H0M655 184L960 147 790 195"/>
+<path fill="#395073" d="M742 210L827 173 960 161V210"/>
+<path fill="#273854" d="M825 179L837 145 845 138 839 128 838 110 848 120 858 120 868 108 867 128 859 139 866 154 869 175 910 179 864 180Z"/>
+<path fill="#506183" d="M825 179L837 145 845 138 850 158Z"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#2b4263">
+<text x="56" y="98" font-size="70" font-weight="700" letter-spacing="-3">minitr</text>
+<text x="60" y="137" font-size="17" font-weight="600" letter-spacing="5">FIELD NOTES</text>
+</g></g></svg>
