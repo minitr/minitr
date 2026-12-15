@@ -1,15 +1,13 @@
 ![minitr · Field notes](./horizon.svg)
 
-I’m curious about how people and AI agents work together, especially when software behaves in ways nobody expected.
+I’m curious about what happens between a model making a decision and a program doing the work. These days I’m exploring **Agent Runtime** and **AI Infra**, mostly through small experiments in Go.
 
-### What I’m exploring
+### Questions on my desk
 
-- **Coding agents** · When an agent says a bug is fixed, what would convince me? I start with a test that fails on the original code.
-- **Memory** · A decision made last month can save hours today. How can a tool tell when that decision has gone stale?
-- **Developer tools** · I like tools that make it easy to retrace a surprising result, from the first symptom to the smallest reproducible example.
+- **Agent Runtime** · If a tool finishes just as an agent crashes, how can the agent resume without doing the same work twice?
+- **AI Infra** · When a request slows down, how much time went into the queue, model inference, and tool calls?
+- **Developer tools** · What’s the smallest example I can leave behind so someone else can reproduce a bug?
 
 ---
 
-最近在琢磨一个问题。如果只能给下一个接手的人留一条线索，我会留下什么？
-
-我会选一个能重现问题的小例子。它能帮人看懂当时发生了什么，也能让人亲手试试，今天的答案还成不成立。
+最近在学着用 Go 拆解智能体的运行过程。我喜欢从一个具体的故障开始，沿着一次请求往回找，再把理解写成可以反复运行的小实验。
